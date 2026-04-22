@@ -1,0 +1,1237 @@
+{
+  "model": "colbertv2",
+  "config": {
+    "topk": 1000
+  },
+  "overall_metrics": {
+    "MRR@10": 0.6739573434695378,
+    "Recall@50": 0.888950480413897,
+    "Recall@1000": 0.9910938654841095,
+    "NDCG@10": 0.5550580582959131,
+    "MAP@10": 0.3487053021504239,
+    "Hits@10": 0.9450110864745012,
+    "Hits@4": 0.8266075388026608,
+    "Success@5": 0.8620842572062084,
+    "Chain_Recall@10": 0.3232815964523282,
+    "Chain_Recall@50": 0.753880266075388,
+    "Chain_Recall@1000": 0.9804878048780488,
+    "Partial_Recall@10": 0.6483000739098308,
+    "Partial_Recall@50": 0.888950480413897
+  },
+  "metrics_by_question_type": {
+    "inference_query": {
+      "MRR@10": 0.5884998443821966,
+      "Recall@50": 0.8587622549019599,
+      "Recall@1000": 0.9947916666666666,
+      "NDCG@10": 0.4725800753174517,
+      "MAP@10": 0.25555162458501934,
+      "Hits@10": 0.9178921568627451,
+      "Hits@4": 0.7647058823529411,
+      "Success@5": 0.8161764705882353,
+      "Chain_Recall@10": 0.1642156862745098,
+      "Chain_Recall@50": 0.6605392156862745,
+      "Chain_Recall@1000": 0.9828431372549019,
+      "Partial_Recall@10": 0.5591299019607845,
+      "Partial_Recall@50": 0.8587622549019599
+    },
+    "comparison_query": {
+      "MRR@10": 0.7588567163625572,
+      "Recall@50": 0.8962227414330216,
+      "Recall@1000": 0.9877336448598131,
+      "NDCG@10": 0.6144646588473563,
+      "MAP@10": 0.4212103020076151,
+      "Hits@10": 0.977803738317757,
+      "Hits@4": 0.8808411214953271,
+      "Success@5": 0.9088785046728972,
+      "Chain_Recall@10": 0.4100467289719626,
+      "Chain_Recall@50": 0.7885514018691588,
+      "Chain_Recall@1000": 0.9754672897196262,
+      "Partial_Recall@10": 0.6995716510903428,
+      "Partial_Recall@50": 0.8962227414330216
+    },
+    "temporal_query": {
+      "MRR@10": 0.6689135288191888,
+      "Recall@50": 0.920526014865638,
+      "Recall@1000": 0.9908519153802174,
+      "NDCG@10": 0.5832741544166478,
+      "MAP@10": 0.37263175329213105,
+      "Hits@10": 0.934819897084048,
+      "Hits@4": 0.8336192109777015,
+      "Success@5": 0.8576329331046312,
+      "Chain_Recall@10": 0.41852487135506006,
+      "Chain_Recall@50": 0.8336192109777015,
+      "Chain_Recall@1000": 0.9845626072041166,
+      "Partial_Recall@10": 0.6978273299028026,
+      "Partial_Recall@50": 0.920526014865638
+    }
+  },
+  "metrics_by_hops": {
+    "3": {
+      "MRR@10": 0.6196918227445214,
+      "Recall@50": 0.9027420736932293,
+      "Recall@1000": 0.9957155098543274,
+      "NDCG@10": 0.514074099888302,
+      "MAP@10": 0.28834873709552417,
+      "Hits@10": 0.9370179948586118,
+      "Hits@4": 0.8033419023136247,
+      "Success@5": 0.8393316195372751,
+      "Chain_Recall@10": 0.2377892030848329,
+      "Chain_Recall@50": 0.7686375321336761,
+      "Chain_Recall@1000": 0.987146529562982,
+      "Partial_Recall@10": 0.6152527849185958,
+      "Partial_Recall@50": 0.9027420736932293
+    },
+    "2": {
+      "MRR@10": 0.7458371949335807,
+      "Recall@50": 0.8892493049119555,
+      "Recall@1000": 0.9856348470806302,
+      "NDCG@10": 0.6160268570135617,
+      "MAP@10": 0.43802297100489895,
+      "Hits@10": 0.9518072289156626,
+      "Hits@4": 0.8582020389249305,
+      "Success@5": 0.8841519925857275,
+      "Chain_Recall@10": 0.4633920296570899,
+      "Chain_Recall@50": 0.7859128822984245,
+      "Chain_Recall@1000": 0.9731232622798888,
+      "Partial_Recall@10": 0.7075996292863763,
+      "Partial_Recall@50": 0.8892493049119555
+    },
+    "4": {
+      "MRR@10": 0.5851639148121559,
+      "Recall@50": 0.8611809045226131,
+      "Recall@1000": 0.996859296482412,
+      "NDCG@10": 0.4698826457953593,
+      "MAP@10": 0.22454360094121387,
+      "Hits@10": 0.9422110552763819,
+      "Hits@4": 0.7864321608040201,
+      "Success@5": 0.8467336683417085,
+      "Chain_Recall@10": 0.11055276381909548,
+      "Chain_Recall@50": 0.6381909547738693,
+      "Chain_Recall@1000": 0.9874371859296482,
+      "Partial_Recall@10": 0.5521356783919598,
+      "Partial_Recall@50": 0.8611809045226131
+    }
+  },
+  "efficiency": {
+    "avg_query_latency_ms": 140.15866865014806,
+    "index_size_gb": 0.0336,
+    "indexing_time_s": 4139.08,
+    "num_passages": 5812
+  },
+  "failure_analysis": {
+    "summary": {
+      "total_queries": 2255,
+      "complete_failures": 124,
+      "complete_failure_rate": 0.054988913525498895,
+      "partial_failures": 1402,
+      "partial_failure_rate": 0.6217294900221729,
+      "successes": 729,
+      "success_rate": 0.3232815964523282,
+      "avg_rank_of_found": 3.554138469547111,
+      "median_rank_of_found": 3.0,
+      "failure_rate_by_type": {
+        "inference_query": 0.8357843137254902,
+        "comparison_query": 0.5899532710280374,
+        "temporal_query": 0.58147512864494
+      },
+      "failure_rate_by_hops": {
+        "3": 0.7622107969151671,
+        "2": 0.5366079703429101,
+        "4": 0.8894472361809045
+      },
+      "missing_hop_distribution": {
+        "1": 475,
+        "2": 963,
+        "3": 563,
+        "4": 241
+      },
+      "avg_top1_score_success": 18.191041523864076,
+      "avg_top1_score_failure": 17.43454569695349
+    },
+    "complete_failures_sample": [
+      {
+        "query": "After the TechCrunch report on October 7, 2023, concerning Dave Clark's comments on Flexport, and the subsequent TechCrunch article on October 30, 2023, regarding Ryan Petersen's actions at Flexport, was there a change in the nature of the events reported?",
+        "question_type": "temporal_query",
+        "n_hops": 2,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2
+        ],
+        "top1_score": 17.50827407836914,
+        "gold_facts_preview": [
+          "Turmoil at Flexport: Dave Clark, the former Amazon executive who was ousted as CEO of Flexport just ",
+          "Petersen has spent the past month cutting costs, including laying off about 20% of its workers, or a"
+        ]
+      },
+      {
+        "query": "Has the portrayal of Google's market practices in reports by The Age before October 22, 2023, remained consistent with the depiction in The Verge's coverage of the Epic v. Google case, and with TechCrunch's report on the class action antitrust suit filed against Google?",
+        "question_type": "temporal_query",
+        "n_hops": 3,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2,
+          3
+        ],
+        "top1_score": 14.876555442810059,
+        "gold_facts_preview": [
+          "This whole line of argument is called \u201cmarket definition.\u201d If the court decides the relevant market ",
+          "Wired removed the article for not meeting its standards, but the degree to which it was shared on so",
+          "The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google \u201csiphons off\u201d"
+        ]
+      },
+      {
+        "query": "What company, recently reported by TechCrunch to have made significant profitability in the third quarter, has also faced criticism for not adequately preventing incidents and streamlining driver sign-ups, despite being aware of safety concerns since 2014 and introducing new app features to address them?",
+        "question_type": "inference_query",
+        "n_hops": 4,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "top1_score": 18.062353134155273,
+        "gold_facts_preview": [
+          "Hundreds of women have filed lawsuits against Uber claiming the company hasn\u2019t done enough to preven",
+          "The survivors in the joined lawsuit also allege that Uber\u2019s \u201cfast and shallow background checks\u201d are",
+          "Uber has attempted to address sexual assaults by drivers \u2014 which the lawsuits claim Uber has known a",
+          "In the third quarter, Uber generated $394 million in operating income and $219 million worth of net "
+        ]
+      },
+      {
+        "query": "Between the TechCrunch report on Google's approach to deepfake election risks and the subsequent TechCrunch report on a news publisher filing an antitrust suit against Google, was there a change in the portrayal of Google's impact on the industry?",
+        "question_type": "temporal_query",
+        "n_hops": 3,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2,
+          3
+        ],
+        "top1_score": 17.292930603027344,
+        "gold_facts_preview": [
+          "She admits that she may have misinterpreted the evidence, but maintains that Google manipulates Sear",
+          "Over the next six months Google\u2019s report states it has no additional measures planned for YouTube.",
+          "The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google \u201csiphons off\u201d"
+        ]
+      },
+      {
+        "query": "What entity, discussed in articles from both The Verge and Fortune, was involved in implementing a system to prevent liquidation due to software issues, took on losses to maintain another company's balance sheet, and claimed to have acted legally in its business practices as a customer, payment processor, and market maker?",
+        "question_type": "inference_query",
+        "n_hops": 3,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2,
+          3
+        ],
+        "top1_score": 12.9334135055542,
+        "gold_facts_preview": [
+          "Because of that experience, Bankman-Fried suggested an \u201calert\u201d or \u201cdelay\u201d that would keep Alameda fr",
+          "Unfortunately, she did say that she had conversations with investors as part of their due diligence ",
+          "It was a \u201cvery innovative, successful company.\u201d And the business practices between the two were reas"
+        ]
+      },
+      {
+        "query": "Did the article from The Verge about \"Hasbro's Jenga: Super Mario Edition\" and the article from Engadget about the '9th generation iPad' both report a discount on their respective products during the Black Friday sales on Amazon?",
+        "question_type": "comparison_query",
+        "n_hops": 2,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2
+        ],
+        "top1_score": 15.466883659362793,
+        "gold_facts_preview": [
+          "Hasbro\u2019s Jenga: Super Mario Edition is selling for $14.99 ($7 off) at Amazon.",
+          "For a few hours during the Black Friday sales, the 9th generation iPad went as low as $229 at Amazon"
+        ]
+      },
+      {
+        "query": "Which institution, featured in articles from both 'Fortune' and 'The Sydney Morning Herald', has taken an aggressive stance on adjusting interest rates in response to economic data and inflation, particularly influencing the housing market reminiscent of the 1980s?",
+        "question_type": "inference_query",
+        "n_hops": 2,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2
+        ],
+        "top1_score": 12.945331573486328,
+        "gold_facts_preview": [
+          "Back then, just like today, home prices had boomed for years before Fed officials were ultimately fo",
+          "Postponements of such reports could complicate things for the Fed, which has insisted it will make u"
+        ]
+      },
+      {
+        "query": "Did CBSSports.com change its reporting on the performance of Jessica Andrade by November 11, 2023, stating she has suffered two submission losses during her current three-fight winning streak?",
+        "question_type": "temporal_query",
+        "n_hops": 2,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2
+        ],
+        "top1_score": 15.924644470214844,
+        "gold_facts_preview": [
+          "These were just to name a few; over the years, Canelo has fought in increasingly profitable bouts.",
+          "Andrade has four submission losses in her career, two of which came during her current three-fight s"
+        ]
+      },
+      {
+        "query": "Which company, reported by The Verge and TechCrunch, has been associated with altering the internet's appearance, influencing Android app distribution and in-app payment systems, being the sole valid search engine service option for a major tech competitor, and is accused of harming news publishers' revenues through anticompetitive practices?",
+        "question_type": "inference_query",
+        "n_hops": 4,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "top1_score": 15.619606971740723,
+        "gold_facts_preview": [
+          "The company did accomplish that goal, but in doing so, it inadvertently and profoundly changed how t",
+          "For all the other benefits they get from Android, Google could solve this problem today if they want",
+          "\u201cCertainly there wasn\u2019t a valid alternative to Google at the time,\u201d Cue said.",
+          "The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google \u201csiphons off\u201d"
+        ]
+      },
+      {
+        "query": "Between the report from Sporting News on September 26, 2023, and the report from CBSSports.com, was there consistency in the promotional offers reported for new customers at Caesars Sportsbook?",
+        "question_type": "temporal_query",
+        "n_hops": 2,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2
+        ],
+        "top1_score": 16.283838272094727,
+        "gold_facts_preview": [
+          "New customers can get up to $1000 in bonus bets if they lose their first bet.",
+          "We expect Caesars to offer the same offer in VT is has elsewhere, with new sign-ups eligible to rece"
+        ]
+      },
+      {
+        "query": "Which company, often covered by The Verge and TechCrunch, has been reported to make deals with major tech companies to maintain its default search engine status, influences local search rankings with specific criteria, and faces a class action antitrust suit for its impact on news publishers' content and revenue?",
+        "question_type": "inference_query",
+        "n_hops": 3,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2,
+          3
+        ],
+        "top1_score": 17.86387062072754,
+        "gold_facts_preview": [
+          "The Justice Department is focused on the deals Google makes \u2014 with Apple but also with Samsung and M",
+          "Google\u2019s public documentation says it uses three categories to rank results that are local to a sear",
+          "The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google \u201csiphons off\u201d"
+        ]
+      },
+      {
+        "query": "What company, featured in articles from both The Verge and TechCrunch, is responsible for ranking local search results, recently showcased new hardware developments at an annual event, and has been accused in a class action antitrust suit of harming news publishers' bottom lines?",
+        "question_type": "inference_query",
+        "n_hops": 3,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2,
+          3
+        ],
+        "top1_score": 15.981319427490234,
+        "gold_facts_preview": [
+          "Google\u2019s public documentation says it uses three categories to rank results that are local to a sear",
+          "Google unveils new hardware: This week was Google\u2019s annual hardware event, where the search and cons",
+          "The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google \u201csiphons off\u201d"
+        ]
+      },
+      {
+        "query": "Which company, covered by TechCrunch for its ability to construct new factories, also offers a two-pack of USB-C-to-USB-C cables as noted by Polygon, introduced invite-only deals during Prime Day as reported by Wired, and is considered by sellers featured on Cnbc | World Business News Leader to provide a life-changing opportunity through its platform?",
+        "question_type": "inference_query",
+        "n_hops": 4,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "top1_score": 14.32107162475586,
+        "gold_facts_preview": [
+          "But given Amazon\u2019s immense resources, you\u2019re able to build factories, ground up.",
+          "You can get this two-pack at Amazon for $15.99, so you can keep one at home and then put the other i",
+          "During Prime Day this past summer, Amazon introduced invite-only deals\u2014a system to help make it easi",
+          "\u201cSelling on Amazon is a life-changing opportunity and the amount of sellers that throw stones at the"
+        ]
+      },
+      {
+        "query": "Does the article from Business Today | Latest Stock Market And Economy News India discuss the cuisine of Italy in the context of a military conflict, while the TechCrunch article focuses on legal strategies within the SBF case?",
+        "question_type": "comparison_query",
+        "n_hops": 2,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2
+        ],
+        "top1_score": 17.438030242919922,
+        "gold_facts_preview": [
+          "Israeli Prime Minister Benjamin Netanyahu said that since this morning, Israel had been at war and i",
+          "There, you can find stories like this in-depth breakdown of what to expect from both sides of the SB"
+        ]
+      },
+      {
+        "query": "Between the report from 'The Guardian' on October 6th featuring Thomas Ramos and the article from 'Sport Grill' on October 31st highlighting Tessa Wullaert, which news source detailed a successful penalty in a European football match?",
+        "question_type": "temporal_query",
+        "n_hops": 2,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2
+        ],
+        "top1_score": 14.293157577514648,
+        "gold_facts_preview": [
+          "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanwa",
+          "Thomas Ramos belted over a penalty and the pressure on Italy continued unabated, Penaud fluffing a g"
+        ]
+      },
+      {
+        "query": "Which company, recently mentioned in articles by both TechCrunch and The Verge, is not planning new measures for a major video platform in the next six months, secures default search engine positions through deals with other tech giants, and is accused of harming news publishers' revenue through anticompetitive practices?",
+        "question_type": "inference_query",
+        "n_hops": 4,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "top1_score": 16.666837692260742,
+        "gold_facts_preview": [
+          "Over the next six months Google\u2019s report states it has no additional measures planned for YouTube.",
+          "The Justice Department is focused on the deals Google makes \u2014 with Apple but also with Samsung and M",
+          "\u201cCertainly there wasn\u2019t a valid alternative to Google at the time,\u201d Cue said.",
+          "The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google \u201csiphons off\u201d"
+        ]
+      },
+      {
+        "query": "Does 'The Guardian' describe 'the match' as a contest of financial disparity between teams, while 'CBSSports.com' focuses on the current performance of the 'Dallas team' without mentioning their financial status?",
+        "question_type": "comparison_query",
+        "n_hops": 2,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2
+        ],
+        "top1_score": 14.054906845092773,
+        "gold_facts_preview": [
+          "\u201cIt was the millionaires of the Premier League against the youngsters of the Championship,\u201d reflecte",
+          "The Commanders are coming off a dud last week against the Giants, while Dallas is flying high."
+        ]
+      },
+      {
+        "query": "Between the report from The Roar | Sports Writers Blog on the All Blacks' performance published on October 18, 2023, and the report from The Roar | Sports Writers Blog on the All Blacks' mindset published on October 26, 2023, was there a change in the narrative regarding the team's focus and playing intentions?",
+        "question_type": "temporal_query",
+        "n_hops": 3,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2,
+          3
+        ],
+        "top1_score": 16.762939453125,
+        "gold_facts_preview": [
+          "It would seem that, as the Springboks play for their country, the All Blacks are playing for themsel",
+          "The Springboks took a 12-3 lead after 34 minutes when the All Blacks once again failed to release on",
+          "It comes despite Argentina knocking over the All Blacks last year in Christchurch, as well as a maid"
+        ]
+      },
+      {
+        "query": "Who is the player that played a crucial role in anchoring the team, demonstrated his ability to conclude a game with a significant hit, showcased an exemplary performance, but struggled to score against legspin bowling in the 12th over, as reported by The Guardian in a series of articles covering the West Indies v England men's T20 cricket internationals?",
+        "question_type": "inference_query",
+        "n_hops": 4,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "top1_score": 14.005120277404785,
+        "gold_facts_preview": [
+          "Instead it\u2019s Shai Hope, who is happily playing the anchor role, who faces five of the six deliveries",
+          "It was eventually won for West Indies with four balls to spare and in the most unfitting of ways \u2013 w",
+          "6d ago 22.54 GMT 16th over: West Indies 112-4 (Hope 29, Powell 8) Hope, who is playing an exemplary ",
+          "13 Dec 2023 00.58 GMT 12th over: West Indies 102-4 (Hope 26, Hetmyer 1) Just a single and the wicket"
+        ]
+      },
+      {
+        "query": "Which company, despite facing financial stability issues according to a TechCrunch article, is expected to promote an \"app store for AI\" as a primary platform for AI tools and toys and is also planning to launch GPT-4 with vision alongside a Turbo API, as reported by TechCrunch?",
+        "question_type": "inference_query",
+        "n_hops": 3,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2,
+          3
+        ],
+        "top1_score": 18.1870174407959,
+        "gold_facts_preview": [
+          "The \u201capp store for AI\u201d will be pushed hard as the platform to get your AI toys and tools from, and n",
+          "Despite being the hottest tech company in the world right now and everyone talking about ChatGPT, Op",
+          "OpenAI announced that GPT-4 with vision will become available alongside the upcoming launch of GPT-4"
+        ]
+      },
+      {
+        "query": "Has the portrayal of Google's market practices in reports by The Age after October 22, 2023, remained consistent with the depiction in The Verge's coverage of the Epic v. Google case, and with TechCrunch's report on the class action antitrust suit filed against Google?",
+        "question_type": "temporal_query",
+        "n_hops": 3,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2,
+          3
+        ],
+        "top1_score": 14.993510246276855,
+        "gold_facts_preview": [
+          "This whole line of argument is called \u201cmarket definition.\u201d If the court decides the relevant market ",
+          "Wired removed the article for not meeting its standards, but the degree to which it was shared on so",
+          "The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google \u201csiphons off\u201d"
+        ]
+      },
+      {
+        "query": "Which company, according to articles from TechCrunch and The Verge, not only learns from the missteps of its competitors to deliver superior products but also enforces uniform terms on developers through its store and payment system while simultaneously justifying its choice of a default search engine on its devices due to the lack of a valid alternative?",
+        "question_type": "inference_query",
+        "n_hops": 3,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2,
+          3
+        ],
+        "top1_score": 16.19007682800293,
+        "gold_facts_preview": [
+          "Apple has an established pattern of waiting, watching and learning from other companies\u2019 failures, t",
+          "\u201cWe make Google be the default search engine,\u201d he said, \u201cbecause we\u2019ve always thought it was the bes",
+          "They use their store, their payments, they force developers to all have the same terms, they force O"
+        ]
+      },
+      {
+        "query": "Between the article published by Sporting News on 2023-10-02 and the one on 2023-11-06, has the explanation of what bettors can place prop bets on remained consistent or inconsistent?",
+        "question_type": "temporal_query",
+        "n_hops": 2,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2
+        ],
+        "top1_score": 14.966971397399902,
+        "gold_facts_preview": [
+          "You can find value in player and team props by gathering information from multiple sources and track",
+          "You can also bet on team props, such as whether a team will lead at the end of a certain quarter or "
+        ]
+      },
+      {
+        "query": "What company, recently covered by TechCrunch for both its financial performance in the third quarter and its criticized safety measures, is known for its ride-sharing services?",
+        "question_type": "inference_query",
+        "n_hops": 2,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2
+        ],
+        "top1_score": 16.892555236816406,
+        "gold_facts_preview": [
+          "Hundreds of women have filed lawsuits against Uber claiming the company hasn\u2019t done enough to preven",
+          "In the third quarter, Uber generated $394 million in operating income and $219 million worth of net "
+        ]
+      },
+      {
+        "query": "Which company, recently reported by both TechCrunch and The Verge, is known for its impact on the internet's appearance, has no new measures planned for YouTube in the upcoming months, was described as the only valid search engine service option during a court defense, and is accused of harming news publishers' revenue through anticompetitive practices?",
+        "question_type": "inference_query",
+        "n_hops": 4,
+        "found": 0,
+        "found_ranks": {},
+        "missing_hop_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "top1_score": 15.918739318847656,
+        "gold_facts_preview": [
+          "Over the next six months Google\u2019s report states it has no additional measures planned for YouTube.",
+          "The company did accomplish that goal, but in doing so, it inadvertently and profoundly changed how t",
+          "\u201cCertainly there wasn\u2019t a valid alternative to Google at the time,\u201d Cue said.",
+          "The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google \u201csiphons off\u201d"
+        ]
+      }
+    ],
+    "partial_failures_sample": [
+      {
+        "query": "Who is the individual associated with the cryptocurrency industry facing a criminal trial on fraud and conspiracy charges, as reported by both The Verge and TechCrunch, and is accused by prosecutors of committing fraud for personal gain?",
+        "question_type": "inference_query",
+        "n_hops": 3,
+        "found": 2,
+        "found_ranks": {
+          "0": 1,
+          "1": 5
+        },
+        "missing_hop_indices": [
+          3
+        ],
+        "top1_score": 19.572858810424805,
+        "gold_facts_preview": [
+          "Before his fall, Bankman-Fried made himself out to be the Good Boy of crypto \u2014 the trustworthy face ",
+          "The highly anticipated criminal trial for Sam Bankman-Fried, former CEO of bankrupt crypto exchange ",
+          "The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great weal"
+        ]
+      },
+      {
+        "query": "Does the TechCrunch article on Twitch's subscription revenue split policy indicate a different monetization strategy compared to the TechCrunch article on Beeper's plans for Beeper Mini subscriptions?",
+        "question_type": "comparison_query",
+        "n_hops": 2,
+        "found": 1,
+        "found_ranks": {
+          "0": 1
+        },
+        "missing_hop_indices": [
+          2
+        ],
+        "top1_score": 17.699689865112305,
+        "gold_facts_preview": [
+          "Last year, the company announced that it would end the 70/30 subscription revenue split deal that it",
+          "\u201cAs soon as things stabilize (we hope they will), we\u2019ll look at turning on subscriptions again,\u201d the"
+        ]
+      },
+      {
+        "query": "What is the name of the organization discussed in TechCrunch articles that, despite its financial instability, is recognized for creating ChatGPT, which is both a priority and a platform for ongoing innovations, and is planning to enhance its capabilities with the release of GPT-4 and associated APIs?",
+        "question_type": "inference_query",
+        "n_hops": 4,
+        "found": 2,
+        "found_ranks": {
+          "3": 1,
+          "2": 6
+        },
+        "missing_hop_indices": [
+          1,
+          2
+        ],
+        "top1_score": 16.602840423583984,
+        "gold_facts_preview": [
+          "Despite being the hottest tech company in the world right now and everyone talking about ChatGPT, Op",
+          "It has been a whirlwind four days for OpenAI, the generative AI poster child behind the smash hit Ch",
+          "Indeed, ChatGPT became priority number one at OpenAI \u2014 not simply a one-off product but a developmen",
+          "OpenAI announced that GPT-4 with vision will become available alongside the upcoming launch of GPT-4"
+        ]
+      },
+      {
+        "query": "Which company, as reported by both TechCrunch and The Verge, has spent billions to maintain its default search engine status on various platforms and is also accused of harming news publishers\u2019 revenue through its business practices?",
+        "question_type": "inference_query",
+        "n_hops": 3,
+        "found": 1,
+        "found_ranks": {
+          "0": 1
+        },
+        "missing_hop_indices": [
+          2,
+          3
+        ],
+        "top1_score": 19.259780883789062,
+        "gold_facts_preview": [
+          "When Google\u2019s search head Prabhakar Raghavan testified in court on October 28, he revealed that the ",
+          "The Justice Department is focused on the deals Google makes \u2014 with Apple but also with Samsung and M",
+          "The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google \u201csiphons off\u201d"
+        ]
+      },
+      {
+        "query": "Does 'The Age' article suggest that Australia's Davis Cup team is aiming for an improvement in their performance compared to the previous year, while the 'Sporting News' article indicates that the South Africa national rugby team has already achieved an improvement to reach the Rugby World Cup semi-finals?",
+        "question_type": "comparison_query",
+        "n_hops": 2,
+        "found": 1,
+        "found_ranks": {
+          "0": 5
+        },
+        "missing_hop_indices": [
+          2
+        ],
+        "top1_score": 17.843833923339844,
+        "gold_facts_preview": [
+          "\u201cHopefully we can go one better this year,\u201d he added, recalling the 2-0 defeat by Canada in 2022.",
+          "England will no doubt be looking to echo the spirit of 2019, when they beat the All Blacks 19-7 to r"
+        ]
+      },
+      {
+        "query": "Which entity is currently engaged with Amazon to address competition concerns, facilitating dialogue with consumer groups against Meta, deploying staff within its AI Office for future regulations, and has previously focused on illegal content and disinformation issues related to the Israel-Hamas war, as reported by TechCrunch?",
+        "question_type": "inference_query",
+        "n_hops": 4,
+        "found": 1,
+        "found_ranks": {
+          "0": 1
+        },
+        "missing_hop_indices": [
+          2,
+          3,
+          4
+        ],
+        "top1_score": 17.954978942871094,
+        "gold_facts_preview": [
+          "We continue to work through the process with the European Commission and are focused on addressing i",
+          "The process also loops in the European Commission to help facilitate dialogue, assess issues and bri",
+          "And some of these staff will also be deployed within the European Commission,\u201d they added.",
+          "Its earlier actions were focused on concerns about the spread of illegal content and disinformation "
+        ]
+      },
+      {
+        "query": "Which company, known for its dominance in the e-reader space and for offering exclusive invite-only deals during sales events, faced a stock decline due to an antitrust lawsuit reported by 'The Sydney Morning Herald' and discussed by sellers in a 'Cnbc | World Business News Leader' article?",
+        "question_type": "inference_query",
+        "n_hops": 4,
+        "found": 2,
+        "found_ranks": {
+          "1": 1,
+          "3": 2
+        },
+        "missing_hop_indices": [
+          1,
+          3
+        ],
+        "top1_score": 14.93967342376709,
+        "gold_facts_preview": [
+          "Amazon tumbled 4 per cent after the Federal Trade Commission and 17 state attorneys general filed an",
+          "During Prime Day this past summer, Amazon introduced invite-only deals\u2014a system to help make it easi",
+          "Amazon, one of the pioneers of the e-reader, has dominated the space for years with its ever-expandi",
+          "\u201cSelling on Amazon is a life-changing opportunity and the amount of sellers that throw stones at the"
+        ]
+      },
+      {
+        "query": "Does the Sporting News article suggest that streaming services do not require a subscription for viewing the Cowboys vs. 49ers game, in contrast to the Polygon article's claim about film availability on streaming platforms without a subscription?",
+        "question_type": "comparison_query",
+        "n_hops": 2,
+        "found": 1,
+        "found_ranks": {
+          "0": 3
+        },
+        "missing_hop_indices": [
+          2
+        ],
+        "top1_score": 17.57611846923828,
+        "gold_facts_preview": [
+          "Fans can also stream the game via Peacock or NBCSports.com with a subscription, along with Fubo, whi",
+          "Where to watch: Streaming free with ads on Tubi, and free with a library card on Kanopy."
+        ]
+      },
+      {
+        "query": "Has the advice provided by Sporting News to bettors regarding the evaluation of betting opportunities and offers involved reading requirements, going with the favored Eagles, and focusing on hype between the reports published on September 28, 2023, and December 18, 2023?",
+        "question_type": "temporal_query",
+        "n_hops": 3,
+        "found": 1,
+        "found_ranks": {
+          "1": 3
+        },
+        "missing_hop_indices": [
+          1,
+          3
+        ],
+        "top1_score": 16.295095443725586,
+        "gold_facts_preview": [
+          "We urge you to read the requirements for any available promotions and offers before accepting them s",
+          "Since you need your moneyline bet to win to claim the $150 in bonus bets, if you\u2019re wagering on toni",
+          "For bettors, where there is hype, there's also an opportunity to make some money."
+        ]
+      },
+      {
+        "query": "Which company, covered by Engadget and Polygon, is set to release an updated gaming hardware with over 300 improvements on November 16, emphasizing a singular performance target for developers?",
+        "question_type": "inference_query",
+        "n_hops": 4,
+        "found": 3,
+        "found_ranks": {
+          "1": 4,
+          "0": 7,
+          "2": 7
+        },
+        "missing_hop_indices": [
+          4
+        ],
+        "top1_score": 15.592643737792969,
+        "gold_facts_preview": [
+          "Valve has announced a new Steam Deck and \u2014 double surprise \u2014 we\u2019ve already reviewed it.",
+          "Since the original Steam Deck launched, Valve has been improving the hardware through updates \u2014 its ",
+          "For now, Griffais explained, it's important to Valve that developers don't need to \"split their atte",
+          "The Steam Deck OLED will go on sale on November 16th at 1pm ET, and Valve has units ready to ship th"
+        ]
+      },
+      {
+        "query": "Does the TechCrunch article suggest that Amazon's large language model (LLM) is not trained on kids' responses, while The Age article raises concerns about TikTok's pixel collecting data without consent?",
+        "question_type": "comparison_query",
+        "n_hops": 2,
+        "found": 1,
+        "found_ranks": {
+          "0": 1
+        },
+        "missing_hop_indices": [
+          2
+        ],
+        "top1_score": 17.905107498168945,
+        "gold_facts_preview": [
+          "In terms of privacy, the company notes it\u2019s not training its LLM on kids\u2019 answers.",
+          "Credit: AP \u2018Remove that pixel\u2019 The extent of data collected by TikTok\u2019s pixel without user consent h"
+        ]
+      },
+      {
+        "query": "Did the report from Cnbc | World Business News Leader on \"Nike's Latin America and Asia Pacific unit\" or the article from Fortune on the \"U.S. home sales price\" both report a decrease in their respective financial figures?",
+        "question_type": "comparison_query",
+        "n_hops": 2,
+        "found": 1,
+        "found_ranks": {
+          "0": 1
+        },
+        "missing_hop_indices": [
+          2
+        ],
+        "top1_score": 17.129859924316406,
+        "gold_facts_preview": [
+          "Sales in its Latin America and Asia Pacific unit came in 2% higher at $1.57 billion, just shy of the",
+          "And even after a near doubling of mortgage rates, that figure rose to $69,400 by the second quarter "
+        ]
+      },
+      {
+        "query": "Which company, according to articles from TechCrunch and The Verge, not only spent billions to maintain its default search engine status across various devices and platforms but was also considered by a major tech competitor as the only valid option for such services at the time of their deal, and is simultaneously facing a class action lawsuit for allegedly harming news publishers' revenues through its business practices?",
+        "question_type": "inference_query",
+        "n_hops": 3,
+        "found": 1,
+        "found_ranks": {
+          "0": 1
+        },
+        "missing_hop_indices": [
+          2,
+          3
+        ],
+        "top1_score": 18.649837493896484,
+        "gold_facts_preview": [
+          "When Google\u2019s search head Prabhakar Raghavan testified in court on October 28, he revealed that the ",
+          "\u201cCertainly there wasn\u2019t a valid alternative to Google at the time,\u201d Cue said.",
+          "The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google \u201csiphons off\u201d"
+        ]
+      },
+      {
+        "query": "Do 'The Verge' and 'Engadget' articles both suggest that 'Consumers' have guides or opportunities to make better purchasing decisions, while 'TechCrunch' discusses 'Consumers' desire for a new model in a different sector?",
+        "question_type": "comparison_query",
+        "n_hops": 3,
+        "found": 1,
+        "found_ranks": {
+          "1": 8
+        },
+        "missing_hop_indices": [
+          1,
+          3
+        ],
+        "top1_score": 13.967561721801758,
+        "gold_facts_preview": [
+          "And if you want to do even more research before making a buying decision, we\u2019ve put together guides ",
+          "Or, if you missed out on any of the deals from Prime Day in July, this year's \"Prime Big Deal Days\" ",
+          "Consumers are hungry for a new way of social networking, where trust and safety are paramount and po"
+        ]
+      },
+      {
+        "query": "After TechCrunch reported on October 31, 2023, about Google's financial strategies to maintain its search engine dominance, and again on December 15, 2023, about a class action antitrust suit filed against Google, was there inconsistency in the portrayal of Google's competitive practices according to TechCrunch?",
+        "question_type": "temporal_query",
+        "n_hops": 3,
+        "found": 2,
+        "found_ranks": {
+          "0": 4,
+          "1": 7
+        },
+        "missing_hop_indices": [
+          3
+        ],
+        "top1_score": 18.461811065673828,
+        "gold_facts_preview": [
+          "When Google\u2019s search head Prabhakar Raghavan testified in court on October 28, he revealed that the ",
+          "But it didn\u2019t release the full model, Gemini Ultra \u2014 only a \u201clite\u201d version called Gemini Pro.",
+          "The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google \u201csiphons off\u201d"
+        ]
+      },
+      {
+        "query": "Does the TechCrunch article on GPT-4 suggest a greater ease of prompting toxic output compared to other models, while the TechCrunch article on Meta's open source AI approach indicate concerns of potential danger and disinformation from industry competitors like Google, OpenAI, and Microsoft?",
+        "question_type": "comparison_query",
+        "n_hops": 2,
+        "found": 1,
+        "found_ranks": {
+          "0": 2
+        },
+        "missing_hop_indices": [
+          2
+        ],
+        "top1_score": 16.143478393554688,
+        "gold_facts_preview": [
+          "Because GPT-4 is more likely to follow the instructions of \u201cjailbreaking\u201d prompts, the co-authors cl",
+          "Google, OpenAI and Microsoft, a close OpenAI partner and investor, have been among the chief critics"
+        ]
+      },
+      {
+        "query": "Does the TechCrunch article suggest that Sam Altman is involved in a new venture, while the Fortune article discusses the roles of Matt Huang and Gary Wang in the context of venture capital and FTX, without indicating any new venture involvement for them?",
+        "question_type": "comparison_query",
+        "n_hops": 2,
+        "found": 1,
+        "found_ranks": {
+          "0": 2
+        },
+        "missing_hop_indices": [
+          2
+        ],
+        "top1_score": 16.905658721923828,
+        "gold_facts_preview": [
+          "Altman has been telling investors that he\u2019s planning to launch a new venture, according to The Infor",
+          "Yedidia will continue his testimony on Thursday, followed by Matt Huang, a former partner at the hig"
+        ]
+      },
+      {
+        "query": "Between the TechCrunch report on Epic Games' antitrust battle with Google published on November 6, 2023, and the TechCrunch report on a news publisher filing a class action antitrust suit against Google published on December 15, 2023, was there consistency in the portrayal of Google's anticompetitive allegations?",
+        "question_type": "temporal_query",
+        "n_hops": 3,
+        "found": 1,
+        "found_ranks": {
+          "0": 1
+        },
+        "missing_hop_indices": [
+          2,
+          3
+        ],
+        "top1_score": 20.221118927001953,
+        "gold_facts_preview": [
+          "Epic will also suggest that Google hid items from discovery by allowing execs and employees to have ",
+          "In blog posts and press materials, Google touted Gemini\u2019s superior architecture and capabilities, cl",
+          "The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google \u201csiphons off\u201d"
+        ]
+      },
+      {
+        "query": "Between the report by The Verge on Apple's defense of its Google Search deal published on September 26, 2023, and the report by TechCrunch on the class action antitrust suit against Google published on December 15, 2023, was there no change in the portrayal of Google's business practices with other companies?",
+        "question_type": "temporal_query",
+        "n_hops": 3,
+        "found": 2,
+        "found_ranks": {
+          "0": 4,
+          "2": 6
+        },
+        "missing_hop_indices": [
+          2
+        ],
+        "top1_score": 18.88480567932129,
+        "gold_facts_preview": [
+          "The Justice Department is focused on the deals Google makes \u2014 with Apple but also with Samsung and M",
+          "Google compared the performance of Gemini Pro to GPT-4\u2019s predecessor, GPT-3.5, a model that\u2019s around",
+          "The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google \u201csiphons off\u201d"
+        ]
+      },
+      {
+        "query": "Did the Sporting News report a victory for the Dallas Cowboys over the Seattle Seahawks in Week 13 of the NFL season, and did the same source also report a win for the Detroit Lions against the Green Bay Packers?",
+        "question_type": "comparison_query",
+        "n_hops": 2,
+        "found": 1,
+        "found_ranks": {
+          "0": 3
+        },
+        "missing_hop_indices": [
+          2
+        ],
+        "top1_score": 20.609407424926758,
+        "gold_facts_preview": [
+          "The Cowboys opened Week 13 by rallying to beat the Seahawks on Thursday night, keeping the heat on t",
+          "Fueled by a stout defensive showing, a gritty run game and a bit of fairy dust from the likes of St."
+        ]
+      },
+      {
+        "query": "Does the TechCrunch article suggest that Apple imposes restrictions on browser selection on iPhones, while The Verge article claims that Apple enforces uniform terms through its store and payment system, and does the Engadget article focus on Apple's hardware updates rather than its software policies?",
+        "question_type": "comparison_query",
+        "n_hops": 3,
+        "found": 1,
+        "found_ranks": {
+          "0": 6
+        },
+        "missing_hop_indices": [
+          2,
+          3
+        ],
+        "top1_score": 16.817899703979492,
+        "gold_facts_preview": [
+          "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose",
+          "But, if rumors are to be believed, Apple's focus during the Scary Fast event will be on Macs and a f",
+          "They use their store, their payments, they force developers to all have the same terms, they force O"
+        ]
+      },
+      {
+        "query": "Which individual, associated with both the beginning of a criminal trial reported by TechCrunch and the persuasion of a former Jane Street colleague as detailed by Fortune, is the same person who has entered a not-guilty plea to charges as covered by TechCrunch and is alleged by the prosecution in another TechCrunch article to have sought wealth, power, and influence through fraud?",
+        "question_type": "inference_query",
+        "n_hops": 4,
+        "found": 2,
+        "found_ranks": {
+          "3": 2,
+          "1": 4
+        },
+        "missing_hop_indices": [
+          1,
+          3
+        ],
+        "top1_score": 13.617619514465332,
+        "gold_facts_preview": [
+          "The highly anticipated criminal trial for Sam Bankman-Fried, former CEO of bankrupt crypto exchange ",
+          "And after Bankman-Fried left Jane Street, the high-frequency trading firm where the former billionai",
+          "SBF, as he\u2019s known, has pleaded not-guilty to some seven charges of fraud and conspiracy.",
+          "The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great weal"
+        ]
+      },
+      {
+        "query": "Does the 'Sporting News' article suggest that the Seattle Seahawks are currently on a winning streak, in contrast to the 'Essentially Sports' article which discusses the Houston Astros having had a successful streak prior to their controversy?",
+        "question_type": "comparison_query",
+        "n_hops": 2,
+        "found": 1,
+        "found_ranks": {
+          "0": 3
+        },
+        "missing_hop_indices": [
+          2
+        ],
+        "top1_score": 18.24916648864746,
+        "gold_facts_preview": [
+          "The Eagles are looking to rebound against a Seahawks team that has been reeling even worse, losing f",
+          "By the time the controversy was uncovered, the Astros were well into establishing a streak of succes"
+        ]
+      },
+      {
+        "query": "What company, recently scrutinized by European consumer groups for its ad-free subscription model's GDPR compliance and by EU regulators for content moderation during the Israel-Hamas war, also faces allegations of bias in suppressing Palestinian voices, as reported by TechCrunch?",
+        "question_type": "inference_query",
+        "n_hops": 3,
+        "found": 2,
+        "found_ranks": {
+          "0": 1,
+          "1": 9
+        },
+        "missing_hop_indices": [
+          3
+        ],
+        "top1_score": 20.088390350341797,
+        "gold_facts_preview": [
+          "\u201cThe company\u2019s approach also raises concerns regarding the GDPR,\u201d Pachl further noted.",
+          "Following a content moderation warning from European Union regulators earlier this week, Meta has pu",
+          "Al Saadi said that her frustration with Meta is common among Palestinians, both in occupied territor"
+        ]
+      },
+      {
+        "query": "Who is the individual facing a criminal trial as reported by TechCrunch, persuaded a former colleague from Jane Street to join his ventures as noted by Fortune, communicated his intentions regarding FTX's governance structure to Paradigm according to Cnbc | World Business News Leader, and is accused by the prosecution of committing fraud for personal gain as covered by TechCrunch?",
+        "question_type": "inference_query",
+        "n_hops": 4,
+        "found": 3,
+        "found_ranks": {
+          "3": 1,
+          "2": 4,
+          "1": 5
+        },
+        "missing_hop_indices": [
+          1
+        ],
+        "top1_score": 15.682462692260742,
+        "gold_facts_preview": [
+          "The highly anticipated criminal trial for Sam Bankman-Fried, former CEO of bankrupt crypto exchange ",
+          "And after Bankman-Fried left Jane Street, the high-frequency trading firm where the former billionai",
+          "During cross-examination, Huang said Paradigm pressed Bankman-Fried on the board issue and was told ",
+          "The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great weal"
+        ]
+      }
+    ],
+    "successes_sample": [
+      {
+        "query": "Which individual is implicated in both inflating the value of a Manhattan apartment to a figure not yet achieved in New York City's real estate history, according to 'Fortune', and is also accused of adjusting this apartment's valuation to compensate for a loss in another asset's worth, as reported by 'The Age'?",
+        "question_type": "inference_query",
+        "n_hops": 2,
+        "found": 2,
+        "found_ranks": {
+          "1": 1,
+          "0": 2
+        },
+        "missing_hop_indices": [],
+        "top1_score": 16.663305282592773,
+        "gold_facts_preview": [
+          "No apartment in New York City has ever sold for close to that amount, James said.",
+          "The prosecution argues that was to mask a drop in the value of one of his other properties."
+        ]
+      },
+      {
+        "query": "Who is the figure associated with generative AI technology whose departure from OpenAI was considered shocking according to Fortune, and is also the subject of a prevailing theory suggesting a lack of full truthfulness with the board as reported by TechCrunch?",
+        "question_type": "inference_query",
+        "n_hops": 2,
+        "found": 2,
+        "found_ranks": {
+          "1": 3,
+          "0": 5
+        },
+        "missing_hop_indices": [],
+        "top1_score": 16.267337799072266,
+        "gold_facts_preview": [
+          "Altman\u2019s exit \u201cis indeed shocking as he has been the face of\u201d generative AI technology, said Gartner",
+          "Based on the board\u2019s language and the way these giant tech companies work, this is the prevailing th"
+        ]
+      },
+      {
+        "query": "Do the TechCrunch article on software companies and the Hacker News article on The Epoch Times both report an increase in revenue related to payment and subscription models, respectively?",
+        "question_type": "comparison_query",
+        "n_hops": 2,
+        "found": 2,
+        "found_ranks": {
+          "0": 4,
+          "1": 7
+        },
+        "missing_hop_indices": [],
+        "top1_score": 15.571752548217773,
+        "gold_facts_preview": [
+          "They really just want to be able to accept payments and generate more revenue from being able to do ",
+          "The group reported $76 million in subscription revenue in 2021, compared to nearly $7 million in 201"
+        ]
+      },
+      {
+        "query": "Which online betting platform provides a welcome bonus of up to $1000 in bonus bets for new customers' first losses, runs NBA betting promotions, and is anticipated to extend the same sign-up offer to new users in Vermont, as reported by both CBSSports.com and Sporting News?",
+        "question_type": "inference_query",
+        "n_hops": 3,
+        "found": 3,
+        "found_ranks": {
+          "0": 2,
+          "2": 5,
+          "1": 6
+        },
+        "missing_hop_indices": [],
+        "top1_score": 22.485565185546875,
+        "gold_facts_preview": [
+          "New customers can get up to $1000 in bonus bets if they lose their first bet.",
+          "Additionally, Caesars has a competitive welcome bonus for new players and runs NBA betting promos fo",
+          "We expect Caesars to offer the same offer in VT is has elsewhere, with new sign-ups eligible to rece"
+        ]
+      },
+      {
+        "query": "Who is the individual alleged to have built a thriving crypto exchange on falsehoods and is accused by the prosecution of committing fraud for personal gain, as reported by both Fortune and TechCrunch?",
+        "question_type": "inference_query",
+        "n_hops": 2,
+        "found": 2,
+        "found_ranks": {
+          "0": 4,
+          "1": 8
+        },
+        "missing_hop_indices": [],
+        "top1_score": 19.25461196899414,
+        "gold_facts_preview": [
+          "But \u201call of that, all of it, was built on lies,\u201d Rehn declared to the jury.",
+          "The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great weal"
+        ]
+      },
+      {
+        "query": "Does 'The New York Times' article attribute the success of the Buffalo Bills' defense to the contributions of Jordan Poyer, while the 'Sporting News' article suggests that the Baltimore Ravens' defense needs to improve before their game against the Cincinnati Bengals?",
+        "question_type": "comparison_query",
+        "n_hops": 2,
+        "found": 2,
+        "found_ranks": {
+          "0": 1,
+          "1": 6
+        },
+        "missing_hop_indices": [],
+        "top1_score": 16.404577255249023,
+        "gold_facts_preview": [
+          "What he has done, according to former Bills defensive coordinator Les Frazier, now an analyst for NF",
+          "The defense needs to pick up the pieces, too, stat, ahead of facing the Bengals on a short week."
+        ]
+      },
+      {
+        "query": "Does 'The Independent - Life and Style' article suggesting Prince William's emotional state regarding Princess Diana's death align with the same publication's depiction of the events leading up to her death in 'The Crown season six'?",
+        "question_type": "comparison_query",
+        "n_hops": 2,
+        "found": 2,
+        "found_ranks": {
+          "0": 1,
+          "1": 2
+        },
+        "missing_hop_indices": [],
+        "top1_score": 15.850944519042969,
+        "gold_facts_preview": [
+          "After learning of Diana\u2019s death from his father at the royal residence of Balmoral in Scotland, Will",
+          "The latest installment takes place between the late 1990s to mid-2000s, and includes the lead-up to "
+        ]
+      },
+      {
+        "query": "Was there no change in the portrayal of Google's influence on the digital ecosystem between the report from The Verge on Google's impact on the internet's appearance published on November 1, 2023, and the report from TechCrunch on a class action antitrust suit against Google published later?",
+        "question_type": "temporal_query",
+        "n_hops": 3,
+        "found": 3,
+        "found_ranks": {
+          "2": 2,
+          "0": 3,
+          "1": 7
+        },
+        "missing_hop_indices": [],
+        "top1_score": 17.5835018157959,
+        "gold_facts_preview": [
+          "The company did accomplish that goal, but in doing so, it inadvertently and profoundly changed how t",
+          "This whole line of argument is called \u201cmarket definition.\u201d If the court decides the relevant market ",
+          "The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google \u201csiphons off\u201d"
+        ]
+      },
+      {
+        "query": "Was there inconsistency in Jada Pinkett Smith's statements regarding what she learned from her children after The Independent - Life and Style's report on her views on self-acceptance published at 13:41:30, and before The Independent - Life and Style's subsequent report on the same topic published at 15:48:10 on the same day?",
+        "question_type": "temporal_query",
+        "n_hops": 3,
+        "found": 3,
+        "found_ranks": {
+          "0": 1,
+          "1": 1,
+          "2": 4
+        },
+        "missing_hop_indices": [],
+        "top1_score": 15.743694305419922,
+        "gold_facts_preview": [
+          "This isn\u2019t the first time that Jada has opened up about her long-term commitment to her husband.",
+          "Jada then praised her children for how they\u2019ve helped her grow, adding: \u201cMy children, they\u2019re little",
+          "She praised her and Will\u2019s two children - Jaden, 25, and Willow, 22 - for being her \u201clittle gurus\u201d t"
+        ]
+      },
+      {
+        "query": "Was the news about Taylor Swift's relationship with Travis Kelce inconsistent with the later report from The Independent - Life and Style on December 6, 2023?",
+        "question_type": "temporal_query",
+        "n_hops": 3,
+        "found": 3,
+        "found_ranks": {
+          "0": 2,
+          "1": 3,
+          "2": 7
+        },
+        "missing_hop_indices": [],
+        "top1_score": 21.59563636779785,
+        "gold_facts_preview": [
+          "On his podcast, he later invited the \u201cAnti-Hero\u201d singer to one of his games at Arrowhead Stadium - a",
+          "The game is taking place at Arrowhead Stadium, where Swift has performed herself and attended a game",
+          "Now, Swift has shared that she has nothing to hide in her new relationship with Kelce."
+        ]
+      }
+    ]
+  }
+}
